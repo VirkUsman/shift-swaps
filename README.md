@@ -1,7 +1,5 @@
 # shift-swaps
 
-_Built with AI assistance._
-
 A team rota where two people can swap shifts and a manager signs it off, without
 the swap ever leaving someone on two shifts at once or short of their rest.
 
